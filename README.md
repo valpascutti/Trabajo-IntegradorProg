@@ -147,6 +147,7 @@ https://youtu.be/jYbnbv4euxM
 ---
 
 ## Equipo de desarrollo
+- Marcos A. Mercado
 - Valentina Pascutti
 - Angela Ramos
 - Nazareno Malpassi
